@@ -38,6 +38,6 @@ python3 -c "import json;p='$S/curso.json';c=json.load(open(p));c['modulos']=[{'t
 python3 ~/.claude/skills/formato-curso-v6/scripts/montar-curso.py $S
 node ~/.claude/skills/formato-curso-v6/scripts/auditar-curso.cjs $S/curso.html
 ```
-Meta: **ê¢â°Â¥9/10 e sem falha em 7, 8 e 10** (mire 10/10). Grave sêÂ³ o arquivo final em `~/projetos/areas-eventos-v62/aulas/aula-N.html`.
+Meta: **ê¢â°Â¥9/10 e sem falha em 7, 8 e 10** (mire 10/10). Grave sêÂ³ o arquivo final em `~/projetos/arckhe-areas-eventos-v62/aulas/aula-N.html`.
 NêÂ£o gere imagens, nêÂ£o faêÂ§a git, nêÂ£o chame API externa. Ao terminar, feche qualquer Chromium que tenha aberto.
 Responda: nota do auditor, nêÂº de palavras, e qualquer fato de que ficou em dêÂºvida.

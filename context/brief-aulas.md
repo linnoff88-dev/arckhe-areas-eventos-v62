@@ -1,6 +1,6 @@
 # Brief comum ê¢â¬â aulas 2 a 9 do "êÂreas do ARCKHÉ Eventos v6.2"
 
-Curso: `~/projetos/areas-eventos-v62` (formato-curso-v6, **perfil têÂ©cnico**, 9 aulas, 1 aula = 1 êÂ¡rea do eventos.ARCKHÉ.pro).
+Curso: `~/projetos/areas-eventos-v62` (formato-curso-v6, **perfil têÂ©cnico**, 9 aulas, 1 aula = 1 êÂ¡rea do eventos.ARCKHÉ AI).
 Leia antes: `context/curriculo.md` (promessa, prêÂ¡tica e gancho de cada aula; personagens; cenas), `curso.json` (termos),
 a skill `~/.claude/skills/formato-curso-v6/` (SKILL.md + references/CONTEUDO-INICIANTE.md, V6-DESIGN.md, CHECKLIST-V6.md)
 e o **molde aprovado 10/10**: `aulas/aula-1.html` (GestêÂ£o de IA). Siga a mesma estrutura e densidade.
@@ -27,7 +27,7 @@ Claude ê¢â â Codex sem data de evento; IA Cultivada sem vêÂ­deo;
   e `p.comp-fontes` com os `sources`. Mesmo cuidado de jargêÂ£o.
 - Tela "boa" simulada nunca inventa nêÂºmero, data ou nome que nêÂ£o esteja no pedido mostrado.
 - CartêÂµes `cards-N`: 3 ou 4, frente termina em "?", formas decisêÂ£o/diagnêÂ³stico/aplicaêÂ§êÂ£o, sem repetir a `.cola`.
-- `nav.lnav`: `#aula-(N-1)`/trilha e `#aula-(N+1)`; na aula 9 o prêÂ³ximo êÂ© `#trilha` ("voltar êÂ  trilha ê¢â â"). RodapêÂ© `Aula N êÂ· êÂreas ARCKHÉ v6.2 êÂ· ARCKHÉ AI PRO`.
+- `nav.lnav`: `#aula-(N-1)`/trilha e `#aula-(N+1)`; na aula 9 o prêÂ³ximo êÂ© `#trilha` ("voltar êÂ  trilha ê¢â â"). RodapêÂ© `Aula N êÂ· êÂreas ARCKHÉ v6.2 êÂ· ARCKHÉ AI`.
 - `data-tempo` = palavras/200 + minutos da prêÂ¡tica + 1 (arredonde para cima), alvo 12ê¢â¬â15.
 
 ## Como validar (numa cêÂ³pia isolada, nunca montando no projeto)

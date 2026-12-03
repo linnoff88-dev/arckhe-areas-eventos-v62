@@ -6,7 +6,7 @@ Fonte êÂºnica de fatos: `~/projetos/areas-eventos/conteudo/trilha{1,2,3}.py
 
 ## Descoberta (Passo 0) ê¢â¬â definida pelo agente em 29/09/2026 a partir do plano e do v2; o usuêÂ¡rio pode trocar
 
-1. **Aluno:** profissional ou gestor de 30+ que jêÂ¡ usa IA no trabalho (chat), ouviu falar das êÂ¡reas do eventos.ARCKHÉ.pro
+1. **Aluno:** profissional ou gestor de 30+ que jêÂ¡ usa IA no trabalho (chat), ouviu falar das êÂ¡reas do eventos.ARCKHÉ AI
    e nêÂ£o sabe o que cada uma êÂ© nem por onde comeêÂ§ar.
 2. **ProfissêÂµes-alvo:** **gerente de loja** (SêÂ´nia, 49, loja de calêÂ§ados de bairro com site e WhatsApp) e **analista de RH**
    (Diego, 35, empresa de 120 pessoas). Anti-clone: nêÂ£o usadas nos êÂºltimos v6 (contadora/fisioterapeuta, dona de clêÂ­nica/contador,

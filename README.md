@@ -3,7 +3,7 @@
 # Áreas do ARCKHÉ AI Eventos v6.2 — O que é cada área
 
 Curso rápido no formato ARCKHÉ AI v6.2 (iniciante 30+, aulas de ~15 minutos): as nove áreas de assunto do
-[eventos.https://linnoff88-dev.github.io/arckhe-areas-eventos-v62](https://linnoff88-dev.github.io/arckhe-areas-eventos-v62/), uma por aula, em três módulos. Português, inglês e espanhol.
+[eventos.https://linnoff88-dev.github.io/arckhe-areas-eventos-v62/](https://linnoff88-dev.github.io/arckhe-areas-eventos-v62/), uma por aula, em três módulos. Português, inglês e espanhol.
 
 - Curso: https://linnoff88-dev.github.io/arckhe-areas-eventos-v62/ · English: https://linnoff88-dev.github.io/arckhe-areas-eventos-v62/en/ · Español: https://linnoff88-dev.github.io/arckhe-areas-eventos-v62/es/
 - Edição v2 do mesmo curso: https://linnoff88-dev.github.io/arckhe-areas-eventos-v62/areas-eventos/
